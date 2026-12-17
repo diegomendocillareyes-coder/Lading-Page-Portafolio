@@ -10,7 +10,7 @@
     "odontoflow-demo": "https://odontoflow-one.vercel.app/",
     "odontoflow-repo": "https://github.com/diegomendocillareyes-coder/odontoflow",
     "ares-site": "https://seguridad-total-ares.vercel.app/",
-    "portfolio-repo": "https://github.com/diegomendocillareyes-coder",
+    "portfolio-repo": "https://github.com/diegomendocillareyes-coder/Lading-Page-Portafolio",
     whatsapp: "https://wa.me/51956230545?text=Hola%20Diego", // ej. 'https://wa.me/51956230545?text=Hola%20Diego'
     linkedin: "https://www.linkedin.com/in/diego-mendocilla/",
   };

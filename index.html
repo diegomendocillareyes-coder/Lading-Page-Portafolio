@@ -1,0 +1,1498 @@
+<!doctype html>
+
+<html class="no-js" lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport" />
+    <title>Diego Mendocilla Reyes · Desarrollador de Software, Sistemas de Gestión y Automatizaciones con IA</title>
+    <meta
+      content="Diego Mendocilla Reyes, desarrollador de software en Perú. Construyo aplicaciones web, sistemas de gestión y automatizaciones con IA (n8n, OpenAI, WhatsApp) que ayudan a empresas y clínicas dentales a optimizar procesos."
+      name="description"
+    />
+    <meta content="Diego Mendocilla Reyes" name="author" />
+    <meta
+      content="desarrollador de software Perú, sistemas de gestión, automatizaciones con IA, n8n, asistente WhatsApp, software para clínicas dentales, aplicaciones web, Ingeniería de Sistemas UTP"
+      name="keywords"
+    />
+    <meta content="index, follow" name="robots" />
+    <meta content="#050B16" name="theme-color" />
+    <meta content="dark" name="color-scheme" />
+    <!-- TODO: reemplaza por tu dominio final (ej. https://diegomendocilla.dev/) -->
+    <link href="https://diegomendocilla.vercel.app/" rel="canonical" />
+    <!-- Open Graph / Twitter -->
+    <meta content="website" property="og:type" />
+    <meta content="es_PE" property="og:locale" />
+    <meta content="Diego Mendocilla · Portfolio" property="og:site_name" />
+    <meta content="Diego Mendocilla Reyes · Software, Sistemas de Gestión e IA" property="og:title" />
+    <meta
+      content="Construyo aplicaciones web, sistemas de gestión y automatizaciones inteligentes para negocios. Caso destacado: OdontoFlow AI."
+      property="og:description"
+    />
+    <meta content="https://diegomendocilla.vercel.app/" property="og:url" />
+    <meta content="https://diegomendocilla.vercel.app/assets/img/og-image.jpg" property="og:image" />
+    <meta content="1200" property="og:image:width" />
+    <meta content="630" property="og:image:height" />
+    <meta content="summary_large_image" name="twitter:card" />
+    <meta content="Diego Mendocilla Reyes · Software, Sistemas de Gestión e IA" name="twitter:title" />
+    <meta
+      content="Aplicaciones web, sistemas de gestión y automatizaciones con IA para negocios reales."
+      name="twitter:description"
+    />
+    <meta content="https://diegomendocilla.vercel.app/assets/img/og-image.jpg" name="twitter:image" />
+    <link href="assets/img/favicon.png" rel="icon" type="image/png" />
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&amp;family=Geist+Mono:wght@400;500&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link as="image" href="assets/img/logo-dm-sm.png" rel="preload" />
+    <link href="styles.css" rel="stylesheet" />
+    <script>
+      document.documentElement.classList.replace("no-js", "js");
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "#diego",
+            "name": "Diego Mendocilla Reyes",
+            "jobTitle": "Desarrollador de Software · Sistemas de Gestión · Automatizaciones con IA",
+            "url": "https://diegomendocilla.vercel.app/",
+            "image": "https://diegomendocilla.vercel.app/assets/img/og-image.jpg",
+            "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad Tecnológica del Perú" },
+            "address": { "@type": "PostalAddress", "addressCountry": "PE" },
+            "knowsAbout": [
+              "Desarrollo web",
+              "Sistemas de gestión",
+              "Automatización con IA",
+              "n8n",
+              "OpenAI",
+              "JavaScript",
+              "TypeScript",
+              "PHP",
+              "Java",
+              "Python",
+              "PostgreSQL",
+              "Supabase"
+            ],
+            "sameAs": ["https://github.com/diegomendocillareyes-coder"]
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "OdontoFlow AI",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web",
+            "description": "Recepcionista virtual con IA para clínicas dentales: atiende WhatsApp 24/7, agenda citas y gestiona reservas con Yape y Plin.",
+            "author": { "@id": "#diego" }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <!-- ============ SVG SPRITE (iconos) ============ -->
+    <svg aria-hidden="true" focusable="false" height="0" style="position: absolute" width="0">
+      <defs>
+        <symbol id="i-arrow" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></symbol>
+        <symbol id="i-arrow-up" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></symbol>
+        <symbol id="i-github" viewbox="0 0 24 24">
+          <path
+            d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"
+          ></path>
+        </symbol>
+        <symbol id="i-linkedin" viewbox="0 0 24 24">
+          <path
+            d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"
+          ></path>
+        </symbol>
+        <symbol id="i-mail" viewbox="0 0 24 24">
+          <rect height="16" rx="2" width="20" x="2" y="4"></rect>
+          <path d="m22 7-10 6L2 7"></path>
+        </symbol>
+        <symbol id="i-whatsapp" viewbox="0 0 24 24">
+          <path d="M3 21l1.6-4.8A8.5 8.5 0 1 1 8 19.6L3 21z"></path>
+          <path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.3-1.3-1.8-1-1 .8a4 4 0 0 1-2.5-2.5l.8-1-1-1.8L9 9.5z"></path>
+        </symbol>
+        <symbol id="i-globe" viewbox="0 0 24 24">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"></path>
+        </symbol>
+        <symbol id="i-layers" viewbox="0 0 24 24">
+          <path d="m12 2 10 5-10 5L2 7l10-5z"></path>
+          <path d="m2 17 10 5 10-5M2 12l10 5 10-5"></path>
+        </symbol>
+        <symbol id="i-bot" viewbox="0 0 24 24">
+          <rect height="12" rx="3" width="18" x="3" y="8"></rect>
+          <path d="M12 8V4M8 4h8M9 13v2M15 13v2"></path>
+        </symbol>
+        <symbol id="i-chat" viewbox="0 0 24 24">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          <path d="M8 9h8M8 13h5"></path>
+        </symbol>
+        <symbol id="i-chart" viewbox="0 0 24 24">
+          <path d="M3 3v18h18"></path>
+          <path d="m7 15 4-4 3 3 5-6"></path>
+        </symbol>
+        <symbol id="i-plug" viewbox="0 0 24 24">
+          <path d="M9 2v6M15 2v6M6 8h12v4a6 6 0 0 1-12 0zM12 18v4"></path>
+        </symbol>
+        <symbol id="i-check" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></symbol>
+        <symbol id="i-chevron" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></symbol>
+        <symbol id="i-command" viewbox="0 0 24 24">
+          <path d="M18 3a3 3 0 0 0-3 3v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 0 0 0-6z"></path>
+        </symbol>
+        <symbol id="i-menu" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></symbol>
+        <symbol id="i-x" viewbox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"></path></symbol>
+        <symbol id="i-file" viewbox="0 0 24 24">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+          <path d="M14 2v6h6M9 13h6M9 17h6"></path>
+        </symbol>
+        <symbol id="i-play" viewbox="0 0 24 24"><path d="m6 4 14 8-14 8z"></path></symbol>
+        <symbol id="i-shield" viewbox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></symbol>
+        <symbol id="i-db" viewbox="0 0 24 24">
+          <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+          <path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5M3 12c0 1.7 4 3 9 3s9-1.3 9-3"></path>
+        </symbol>
+        <symbol id="i-code" viewbox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"></path></symbol>
+        <symbol id="i-sparkles" viewbox="0 0 24 24">
+          <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"></path>
+          <path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"></path>
+        </symbol>
+        <symbol id="i-copy" viewbox="0 0 24 24">
+          <rect height="13" rx="2" width="13" x="9" y="9"></rect>
+          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+        </symbol>
+        <symbol id="i-cap" viewbox="0 0 24 24">
+          <path d="M22 10 12 5 2 10l10 5 10-5z"></path>
+          <path d="M6 12v5c3 2 9 2 12 0v-5"></path>
+        </symbol>
+        <symbol id="i-calendar" viewbox="0 0 24 24">
+          <rect height="18" rx="2" width="18" x="3" y="4"></rect>
+          <path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"></path>
+        </symbol>
+        <symbol id="i-clock" viewbox="0 0 24 24">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M12 6v6l4 2"></path>
+        </symbol>
+        <symbol id="i-target" viewbox="0 0 24 24">
+          <circle cx="12" cy="12" r="10"></circle>
+          <circle cx="12" cy="12" r="6"></circle>
+          <circle cx="12" cy="12" r="2"></circle>
+        </symbol>
+        <symbol id="i-download" viewbox="0 0 24 24">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <path d="m7 10 5 5 5-5M12 15V3"></path>
+        </symbol>
+      </defs>
+    </svg>
+    <a class="skip-link" data-i18n="misc.saltar-al-contenido" href="#main">Saltar al contenido</a>
+    <div aria-hidden="true" class="scroll-progress"></div>
+    <!-- Capa decorativa global: ruido, rieles laterales y orbes (solo visual) -->
+    <div aria-hidden="true" class="page-deco">
+      <div class="noise"></div>
+      <div class="rails"><span></span><span></span></div>
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+      <div class="orb orb-c"></div>
+    </div>
+    <!-- ============ HEADER ============ -->
+    <header class="site-header" data-header="">
+      <div class="container header-inner">
+        <a
+          aria-label="Diego Mendocilla, ir al inicio"
+          class="brand"
+          data-i18n-attr="aria-label:nav.diego-mendocilla-ir-al"
+          href="#inicio"
+        >
+          <img alt="" class="brand-logo" height="64" src="assets/img/logo-dm-sm.png" width="200" />
+          <span class="brand-name">Diego Mendocilla</span>
+        </a>
+        <nav aria-label="Principal" class="nav" data-i18n-attr="aria-label:nav.principal">
+          <ul class="nav-list" id="nav-list">
+            <li><a data-i18n="nav.soluciones" href="#soluciones">Soluciones</a></li>
+            <li><a href="#odontoflow">OdontoFlow AI</a></li>
+            <li><a data-i18n="nav.proyectos" href="#proyectos">Proyectos</a></li>
+            <li><a href="#stack">Stack</a></li>
+            <li><a data-i18n="nav.certificaciones" href="#certificaciones">Certificaciones</a></li>
+            <li><a data-i18n="nav.sobre-mi" href="#sobre-mi">Sobre mí</a></li>
+            <li class="nav-cta-mobile">
+              <a class="btn btn-primary" data-i18n="nav.hablemos" href="#contacto">Hablemos</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <div
+            aria-label="Idioma"
+            class="lang-switch"
+            data-i18n-attr="aria-label:nav.idioma;data-tip:nav.cambiar-idioma"
+            data-tip="Cambiar idioma"
+            role="group"
+          >
+            <span aria-hidden="true" class="lang-indicator"></span>
+            <button aria-label="Español" aria-pressed="true" data-lang="es" lang="es" type="button">ES</button>
+            <button aria-label="English" aria-pressed="false" data-lang="en" lang="en" type="button">EN</button>
+          </div>
+          <button
+            aria-label="Abrir buscador rápido (Ctrl + K)"
+            class="kbd-btn"
+            data-cmdk-open=""
+            data-i18n-attr="aria-label:nav.abrir-buscador-rapido-ctrl;data-tip:nav.buscador-rapido"
+            data-tip="Buscador rápido"
+            type="button"
+          >
+            <svg aria-hidden="true" class="icon"><use href="#i-command"></use></svg><span>K</span>
+          </button>
+          <a class="btn btn-primary btn-sm header-cta magnetic" data-i18n="nav.hablemos" href="#contacto">Hablemos</a>
+          <button
+            aria-controls="nav-list"
+            aria-expanded="false"
+            aria-label="Abrir menú"
+            class="menu-toggle"
+            data-i18n-attr="aria-label:nav.abrir-menu"
+            data-menu-toggle=""
+            type="button"
+          >
+            <svg aria-hidden="true" class="icon icon-open"><use href="#i-menu"></use></svg>
+            <svg aria-hidden="true" class="icon icon-close"><use href="#i-x"></use></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <!-- ============ HERO ============ -->
+      <section aria-labelledby="hero-title" class="hero" id="inicio">
+        <div aria-hidden="true" class="hero-bg">
+          <div class="grid-bg"></div>
+          <div class="glow glow-1" data-parallax="0.25"></div>
+          <div class="glow glow-2" data-parallax="-0.15"></div>
+          <div class="beam"></div>
+        </div>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="pill reveal">
+              <span aria-hidden="true" class="pulse-dot"></span
+              ><span data-i18n="hero.disponible-para-proyectos-y"> Disponible para proyectos y prácticas · 2027 </span>
+            </p>
+            <h1
+              class="hero-title reveal"
+              data-i18n="hero.construyo-software-que-optimiza"
+              id="hero-title"
+              style="--d: 1"
+            >
+              Construyo software que <span class="text-gradient">optimiza negocios.</span>
+            </h1>
+            <p aria-live="off" class="hero-roles reveal" style="--d: 2">
+              <span class="mono">&gt;</span>
+              <span
+                class="role-rotator"
+                data-roles='["Desarrollador de Software","Constructor de Sistemas de Gestión","Creador de Automatizaciones con IA","Desarrollador de Aplicaciones Web","Futuro Ingeniero de Sistemas"]'
+                >Desarrollador de Software</span
+              ><span aria-hidden="true" class="caret"></span>
+            </p>
+            <p class="hero-lead reveal" data-i18n="hero.aplicaciones-web-sistemas-de" style="--d: 3">
+              Aplicaciones web, sistemas de gestión y automatizaciones inteligentes que ayudan a empresas y negocios a
+              <strong>optimizar procesos</strong> y <strong>mejorar su presencia digital</strong>.
+            </p>
+            <div class="hero-ctas reveal" style="--d: 4">
+              <a class="btn btn-primary btn-lg magnetic" href="#odontoflow"
+                ><span data-i18n="hero.ver-caso-odontoflow-ai"> Ver caso OdontoFlow AI </span
+                ><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg>
+              </a>
+              <a class="btn btn-ghost btn-lg magnetic" data-i18n="hero.hablemos-de-tu-proyecto" href="#contacto"
+                >Hablemos de tu proyecto</a
+              >
+            </div>
+            <ul
+              aria-label="Datos rápidos"
+              class="hero-meta reveal"
+              data-i18n-attr="aria-label:hero.datos-rapidos"
+              style="--d: 5"
+            >
+              <li>
+                <strong data-count="8">8</strong
+                ><span data-i18n="hero.proyectos-construidos">proyectos construidos</span>
+              </li>
+              <li><strong data-count="8">8</strong><span data-i18n="hero.certificaciones">certificaciones</span></li>
+              <li>
+                <strong>XII</strong><span data-i18n="hero.ciclo-ing-de-sistemas">ciclo · Ing. de Sistemas UTP</span>
+              </li>
+            </ul>
+          </div>
+          <!-- Tarjeta "sistema en vivo" -->
+          <div aria-hidden="true" class="hero-visual reveal" data-parallax="-0.06" style="--d: 3">
+            <div class="flow-card tilt">
+              <div class="flow-head">
+                <span class="dots"><i></i><i></i><i></i></span>
+                <span class="mono flow-title">automation.flow</span>
+                <span class="status"><span class="pulse-dot"></span>live</span>
+              </div>
+              <ol class="flow-steps">
+                <li class="flow-step" style="--i: 0">
+                  <span class="flow-ico"
+                    ><svg class="icon"><use href="#i-whatsapp"></use></svg
+                  ></span>
+                  <div>
+                    <b data-i18n="hero.mensaje-entrante">Mensaje entrante</b
+                    ><small data-i18n="hero.hola-tienen-cita-manana">“Hola, ¿tienen cita mañana?”</small>
+                  </div>
+                  <span class="tag">WhatsApp</span>
+                </li>
+                <li class="flow-step" style="--i: 1">
+                  <span class="flow-ico"
+                    ><svg class="icon"><use href="#i-sparkles"></use></svg
+                  ></span>
+                  <div>
+                    <b data-i18n="hero.ia-interpreta-intencion">IA interpreta intención</b
+                    ><small data-i18n="hero.intent-agendar-cita-0">intent: agendar_cita · 0.97</small>
+                  </div>
+                  <span class="tag">OpenAI</span>
+                </li>
+                <li class="flow-step" style="--i: 2">
+                  <span class="flow-ico"
+                    ><svg class="icon"><use href="#i-db"></use></svg
+                  ></span>
+                  <div>
+                    <b data-i18n="hero.consulta-disponibilidad">Consulta disponibilidad</b
+                    ><small data-i18n="hero.3-horarios-libres-encontrados">3 horarios libres encontrados</small>
+                  </div>
+                  <span class="tag">Supabase</span>
+                </li>
+                <li class="flow-step" style="--i: 3">
+                  <span class="flow-ico ok"
+                    ><svg class="icon"><use href="#i-check"></use></svg
+                  ></span>
+                  <div>
+                    <b data-i18n="hero.cita-confirmada">Cita confirmada</b
+                    ><small data-i18n="hero.recordatorio-programado-24-h">Recordatorio programado 24 h antes</small>
+                  </div>
+                  <span class="tag">n8n</span>
+                </li>
+              </ol>
+              <div class="flow-foot mono"><span>run #1284</span><span>1.8 s</span></div>
+            </div>
+            <div class="float-badge fb-1">
+              <span class="fb-ico"
+                ><svg class="icon"><use href="#i-calendar"></use></svg
+              ></span>
+              <span
+                ><b data-i18n="hero.1-cita-agendada">+1 cita agendada</b
+                ><small class="mono" data-i18n="hero.hace-2-s">hace 2 s</small></span
+              >
+            </div>
+            <div class="float-badge fb-2">
+              <span class="fb-ico fb-ico-blue"
+                ><svg class="icon"><use href="#i-sparkles"></use></svg
+              ></span>
+              <span><b data-i18n="hero.respuesta-ia">Respuesta IA</b><small class="mono">0.8 s · 24/7</small></span>
+            </div>
+          </div>
+        </div>
+        <a
+          aria-label="Ir a soluciones"
+          class="scroll-cue"
+          data-i18n-attr="aria-label:hero.ir-a-soluciones"
+          href="#soluciones"
+        >
+          <span></span>
+        </a>
+      </section>
+      <!-- ============ MARQUEE STACK ============ -->
+      <div
+        aria-label="Tecnologías con las que trabajo"
+        class="marquee"
+        data-i18n-attr="aria-label:misc.tecnologias-con-las-que"
+      >
+        <div class="marquee-track">
+          <ul>
+            <li>TypeScript</li>
+            <li>JavaScript</li>
+            <li>PHP</li>
+            <li>Java</li>
+            <li>Python</li>
+            <li>PostgreSQL</li>
+            <li>Supabase</li>
+            <li>n8n</li>
+            <li>OpenAI</li>
+            <li>Claude Code</li>
+            <li>Codex</li>
+            <li>Vercel</li>
+            <li>GitHub</li>
+            <li>Figma</li>
+          </ul>
+          <ul aria-hidden="true">
+            <li>TypeScript</li>
+            <li>JavaScript</li>
+            <li>PHP</li>
+            <li>Java</li>
+            <li>Python</li>
+            <li>PostgreSQL</li>
+            <li>Supabase</li>
+            <li>n8n</li>
+            <li>OpenAI</li>
+            <li>Claude Code</li>
+            <li>Codex</li>
+            <li>Vercel</li>
+            <li>GitHub</li>
+            <li>Figma</li>
+          </ul>
+        </div>
+      </div>
+      <!-- ============ SOLUCIONES ============ -->
+      <section aria-labelledby="sol-title" class="section" id="soluciones">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow mono" data-i18n="sol.01-soluciones">01 · Soluciones</p>
+            <h2 class="section-title" data-i18n="sol.soluciones-que-puedo-construir" id="sol-title">
+              Soluciones que puedo construir
+            </h2>
+            <p class="section-lead" data-i18n="sol.software-a-medida-para">
+              Software a medida para resolver problemas concretos de operación, atención y crecimiento.
+            </p>
+          </header>
+          <ul class="bento" role="list">
+            <li class="bento-card spotlight reveal span-2">
+              <span class="card-ico"
+                ><svg class="icon"><use href="#i-globe"></use></svg
+              ></span>
+              <h3>
+                <svg aria-hidden="true" class="icon check"><use href="#i-check"></use></svg
+                ><span data-i18n="sol.aplicaciones-web">Aplicaciones Web</span>
+              </h3>
+              <p data-i18n="sol.sitios-y-web-apps">
+                Sitios y web apps rápidas, responsive y optimizadas para SEO, listas para convertir visitas en clientes.
+              </p>
+              <span class="card-tags mono">HTML · CSS · JS · TS · PHP</span>
+            </li>
+            <li class="bento-card spotlight reveal" style="--d: 1">
+              <span class="card-ico"
+                ><svg class="icon"><use href="#i-layers"></use></svg
+              ></span>
+              <h3>
+                <svg aria-hidden="true" class="icon check"><use href="#i-check"></use></svg
+                ><span data-i18n="sol.sistemas-de-gestion">Sistemas de Gestión</span>
+              </h3>
+              <p data-i18n="sol.citas-pacientes-inventario-ventas">
+                Citas, pacientes, inventario, ventas o usuarios: procesos internos ordenados en un solo sistema.
+              </p>
+              <span class="card-tags mono" data-i18n="sol.crud-roles-reportes">CRUD · Roles · Reportes</span>
+            </li>
+            <li class="bento-card spotlight reveal" style="--d: 2">
+              <span class="card-ico"
+                ><svg class="icon"><use href="#i-bot"></use></svg
+              ></span>
+              <h3>
+                <svg aria-hidden="true" class="icon check"><use href="#i-check"></use></svg
+                ><span data-i18n="sol.automatizaciones-con-ia">Automatizaciones con IA</span>
+              </h3>
+              <p data-i18n="sol.flujos-que-eliminan-tareas">
+                Flujos que eliminan tareas repetitivas: clasificar, responder, registrar y notificar sin intervención
+                manual.
+              </p>
+              <span class="card-tags mono">n8n · OpenAI · Webhooks</span>
+            </li>
+            <li class="bento-card spotlight reveal span-2" style="--d: 1">
+              <span class="card-ico"
+                ><svg class="icon"><use href="#i-chat"></use></svg
+              ></span>
+              <h3>
+                <svg aria-hidden="true" class="icon check"><use href="#i-check"></use></svg
+                ><span data-i18n="sol.asistentes-para-whatsapp">Asistentes para WhatsApp</span>
+              </h3>
+              <p data-i18n="sol.recepcionistas-virtuales-que-atienden">
+                Recepcionistas virtuales que atienden 24/7, entienden texto y audio, agendan citas y responden preguntas
+                frecuentes.
+              </p>
+              <span class="card-tags mono" data-i18n="sol.whatsapp-api-llm-agenda">WhatsApp API · LLM · Agenda</span>
+            </li>
+            <li class="bento-card spotlight reveal" style="--d: 2">
+              <span class="card-ico"
+                ><svg class="icon"><use href="#i-chart"></use></svg
+              ></span>
+              <h3>
+                <svg aria-hidden="true" class="icon check"><use href="#i-check"></use></svg
+                ><span data-i18n="sol.dashboards-empresariales">Dashboards Empresariales</span>
+              </h3>
+              <p data-i18n="sol.indicadores-claros-en-tiempo">
+                Indicadores claros en tiempo real para decidir con datos, no con intuición.
+              </p>
+              <span class="card-tags mono" data-i18n="sol.kpis-sql-graficos">KPIs · SQL · Gráficos</span>
+            </li>
+            <li class="bento-card spotlight reveal span-2" style="--d: 3">
+              <span class="card-ico"
+                ><svg class="icon"><use href="#i-plug"></use></svg
+              ></span>
+              <h3>
+                <svg aria-hidden="true" class="icon check"><use href="#i-check"></use></svg
+                ><span data-i18n="sol.integraciones-con-apis-y">Integraciones con APIs y Bases de Datos</span>
+              </h3>
+              <p data-i18n="sol.conecto-tus-herramientas-pagos">
+                Conecto tus herramientas (pagos, CRM, hojas de cálculo, mensajería) con bases de datos PostgreSQL /
+                Supabase para que la información fluya sola.
+              </p>
+              <span class="card-tags mono">REST · PostgreSQL · Supabase</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- ============ CASO PRINCIPAL: ODONTOFLOW AI ============ -->
+      <section aria-labelledby="of-title" class="section case" id="odontoflow">
+        <div aria-hidden="true" class="case-glow"></div>
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow mono" data-i18n="case.02-caso-principal">02 · Caso principal</p>
+            <h2 class="section-title" data-i18n="case.odontoflow-ai" id="of-title">
+              OdontoFlow <span class="text-gradient">AI</span>
+            </h2>
+            <p class="section-lead" data-i18n="case.recepcionista-virtual-con-ia">
+              Recepcionista virtual con IA para clínicas dentales: atiende WhatsApp 24/7, agenda citas y gestiona
+              reservas con Yape y Plin automáticamente.
+            </p>
+            <div class="case-actions">
+              <!-- TODO: reemplaza los enlaces de demo y repositorio -->
+              <a class="btn btn-primary magnetic" data-link="odontoflow-demo" href="#" rel="noopener" target="_blank">
+                <svg aria-hidden="true" class="icon"><use href="#i-play"></use></svg
+                ><span data-i18n="case.ver-demo"> Ver demo </span></a
+              >
+              <a
+                class="btn btn-ghost magnetic"
+                data-link="odontoflow-repo"
+                href="https://github.com/diegomendocillareyes-coder"
+                rel="noopener"
+                target="_blank"
+              >
+                <svg aria-hidden="true" class="icon"><use href="#i-github"></use></svg
+                ><span data-i18n="case.repositorio"> Repositorio </span></a
+              >
+            </div>
+          </header>
+          <!-- Captura principal -->
+          <figure class="case-shot reveal" data-parallax-shot="">
+            <div class="browser">
+              <div aria-hidden="true" class="browser-bar">
+                <span class="dots"><i></i><i></i><i></i></span>
+                <span class="url mono">app.odontoflow.ai</span>
+              </div>
+              <img
+                alt="Landing de OdontoFlow AI: 'Tu recepcionista virtual para clínicas dentales', con botón para solicitar demo por WhatsApp."
+                data-i18n-attr="alt:case.landing-de-odontoflow-ai"
+                decoding="async"
+                height="942"
+                loading="lazy"
+                sizes="(min-width: 1200px) 1100px, 94vw"
+                src="assets/img/odontoflow.webp"
+                srcset="assets/img/odontoflow-960.webp 960w, assets/img/odontoflow.webp 1902w"
+                width="1902"
+              />
+            </div>
+            <figcaption class="mono" data-i18n="case.landing-de-producto-odontoflow">
+              Landing de producto · OdontoFlow AI
+            </figcaption>
+          </figure>
+          <!-- Problema / Solución -->
+          <div class="case-grid">
+            <article class="case-block reveal">
+              <p class="case-label mono">
+                <span class="dot dot-red"></span><span data-i18n="case.problema">Problema</span>
+              </p>
+              <h3 data-i18n="case.pacientes-que-se-pierden">Pacientes que se pierden por no responder a tiempo</h3>
+              <ul class="list">
+                <li data-i18n="case.las-clinicas-reciben-consultas">
+                  Las clínicas reciben consultas por WhatsApp a toda hora, incluso fuera del horario de atención.
+                </li>
+                <li data-i18n="case.la-recepcion-se-satura">
+                  La recepción se satura: mensajes, audios, reprogramaciones y cobros manuales.
+                </li>
+                <li data-i18n="case.cada-mensaje-sin-respuesta">
+                  Cada mensaje sin respuesta es una cita que se va a la competencia.
+                </li>
+              </ul>
+            </article>
+            <article class="case-block reveal" style="--d: 1">
+              <p class="case-label mono">
+                <span class="dot dot-blue"></span><span data-i18n="case.solucion">Solución</span>
+              </p>
+              <h3 data-i18n="case.una-recepcionista-virtual-que">Una recepcionista virtual que nunca duerme</h3>
+              <ul class="list list-check">
+                <li data-i18n="case.atiende-mensajes-y-audios">
+                  Atiende mensajes y audios de WhatsApp 24/7 con lenguaje natural.
+                </li>
+                <li data-i18n="case.consulta-disponibilidad-real-y">
+                  Consulta disponibilidad real y agenda citas en el sistema.
+                </li>
+                <li data-i18n="case.gestiona-el-pago-de">
+                  Gestiona el pago de reservas con Yape y Plin y envía recordatorios.
+                </li>
+                <li data-i18n="case.panel-para-que-la">
+                  Panel para que la clínica vea citas, pacientes y conversaciones.
+                </li>
+              </ul>
+            </article>
+          </div>
+          <!-- Caso de uso -->
+          <div class="usecase reveal">
+            <p class="case-label mono">
+              <span class="dot dot-blue"></span
+              ><span data-i18n="case.caso-de-uso-clinica">Caso de uso · Clínica Sonrisa</span>
+            </p>
+            <ol class="timeline">
+              <li class="reveal" style="--d: 0">
+                <span class="t-time mono">23:14</span>
+                <div>
+                  <b data-i18n="case.el-paciente-escribe">El paciente escribe</b>
+                  <p data-i18n="case.envia-un-audio-pidiendo">Envía un audio pidiendo una limpieza para mañana.</p>
+                </div>
+              </li>
+              <li class="reveal" style="--d: 1">
+                <span class="t-time mono">23:14</span>
+                <div>
+                  <b data-i18n="case.la-ia-entiende-y">La IA entiende y responde</b>
+                  <p data-i18n="case.transcribe-el-audio-detecta">
+                    Transcribe el audio, detecta la intención y ofrece horarios libres.
+                  </p>
+                </div>
+              </li>
+              <li class="reveal" style="--d: 2">
+                <span class="t-time mono">23:15</span>
+                <div>
+                  <b data-i18n="case.reserva-y-pago">Reserva y pago</b>
+                  <p data-i18n="case.el-paciente-elige-10">
+                    El paciente elige 10:00 y paga la reserva por Yape. Se registra en la base de datos.
+                  </p>
+                </div>
+              </li>
+              <li class="reveal" style="--d: 3">
+                <span class="t-time mono">09:00</span>
+                <div>
+                  <b data-i18n="case.recordatorio-automatico">Recordatorio automático</b>
+                  <p data-i18n="case.al-dia-siguiente-recibe">
+                    Al día siguiente recibe un recordatorio y la clínica ve la cita en su panel.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <!-- Tecnologías + Resultados -->
+          <div class="case-grid">
+            <article class="case-block reveal">
+              <p class="case-label mono">
+                <span class="dot dot-blue"></span><span data-i18n="case.tecnologias">Tecnologías</span>
+              </p>
+              <ul class="chips">
+                <li>TypeScript</li>
+                <li>n8n</li>
+                <li>OpenAI</li>
+                <li>WhatsApp Business API</li>
+                <li>Supabase</li>
+                <li>PostgreSQL</li>
+                <li>Vercel</li>
+                <li>Claude Code</li>
+              </ul>
+              <p class="muted small" data-i18n="case.arquitectura-webhook-de-whatsapp">
+                Arquitectura: webhook de WhatsApp → orquestación en n8n → LLM para intención y respuesta → Supabase como
+                fuente de verdad de citas y pacientes → panel web.
+              </p>
+            </article>
+            <article class="case-block reveal" style="--d: 1">
+              <p class="case-label mono">
+                <span class="dot dot-green"></span
+                ><span data-i18n="case.resultados-esperados">Resultados esperados</span>
+              </p>
+              <ul class="results">
+                <li>
+                  <svg aria-hidden="true" class="icon"><use href="#i-clock"></use></svg><strong>24/7</strong
+                  ><span data-i18n="case.atencion-sin-depender-del"
+                    >atención sin depender del horario de recepción</span
+                  >
+                </li>
+                <li>
+                  <svg aria-hidden="true" class="icon"><use href="#i-target"></use></svg
+                  ><strong data-i18n="case.1-min">&lt; 1 min</strong
+                  ><span data-i18n="case.tiempo-de-respuesta-objetivo">tiempo de respuesta objetivo por mensaje</span>
+                </li>
+                <li>
+                  <svg aria-hidden="true" class="icon"><use href="#i-calendar"></use></svg
+                  ><strong data-i18n="case.menos-ausencias">Menos ausencias</strong
+                  ><span data-i18n="case.gracias-a-reservas-pagadas">gracias a reservas pagadas y recordatorios</span>
+                </li>
+                <li>
+                  <svg aria-hidden="true" class="icon"><use href="#i-layers"></use></svg
+                  ><strong data-i18n="case.configuracion-en-24-h">Configuración en 24 h</strong
+                  ><span data-i18n="case.sin-instalar-nada-en">sin instalar nada en la clínica</span>
+                </li>
+              </ul>
+              <p class="muted small" data-i18n="case.metas-de-diseno-del">
+                Metas de diseño del producto; se validarán con clínicas piloto.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- ============ PROYECTOS ============ -->
+      <section aria-labelledby="proj-title" class="section" id="proyectos">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow mono" data-i18n="proj.03-proyectos">03 · Proyectos</p>
+            <h2 class="section-title" data-i18n="proj.proyectos-destacados" id="proj-title">Proyectos destacados</h2>
+            <p class="section-lead" data-i18n="proj.productos-reales-construidos-de">
+              Productos reales construidos de punta a punta: diseño, desarrollo, datos y despliegue.
+            </p>
+          </header>
+          <div class="projects">
+            <article class="project-card tilt reveal featured">
+              <a aria-hidden="true" class="project-media" href="#odontoflow" tabindex="-1">
+                <img
+                  alt=""
+                  decoding="async"
+                  height="475"
+                  loading="lazy"
+                  src="assets/img/odontoflow-960.webp"
+                  width="960"
+                />
+              </a>
+              <div class="project-body">
+                <p class="project-kicker mono" data-i18n="proj.saas-ia-salud">SaaS · IA · Salud</p>
+                <h3><a href="#odontoflow">OdontoFlow AI</a></h3>
+                <p data-i18n="proj.recepcionista-virtual-con-ia">
+                  Recepcionista virtual con IA para clínicas dentales: WhatsApp 24/7, agenda y cobros automáticos.
+                </p>
+                <ul class="chips chips-sm">
+                  <li>n8n</li>
+                  <li>OpenAI</li>
+                  <li>Supabase</li>
+                  <li>TypeScript</li>
+                </ul>
+                <a class="link-arrow" href="#odontoflow"
+                  ><span data-i18n="proj.ver-caso-completo">Ver caso completo </span
+                  ><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg
+                ></a>
+              </div>
+            </article>
+            <article class="project-card tilt reveal" style="--d: 1">
+              <!-- TODO: enlace al sitio publicado de Seguridad Ares -->
+              <a
+                aria-hidden="true"
+                class="project-media"
+                data-link="ares-site"
+                href="#"
+                rel="noopener"
+                tabindex="-1"
+                target="_blank"
+              >
+                <img alt="" decoding="async" height="475" loading="lazy" src="assets/img/ares-960.webp" width="960" />
+              </a>
+              <div class="project-body">
+                <p class="project-kicker mono" data-i18n="proj.web-corporativa-cliente-real">
+                  Web corporativa · Cliente real
+                </p>
+                <h3><a data-link="ares-site" href="#" rel="noopener" target="_blank">Seguridad Ares</a></h3>
+                <p data-i18n="proj.sitio-corporativo-para-ares">
+                  Sitio corporativo para Ares Seguridad Total S.A.C.: catálogo de productos y servicios, cotizaciones y
+                  presencia digital profesional.
+                </p>
+                <ul class="chips chips-sm">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                  <li>SEO</li>
+                </ul>
+                <a class="link-arrow" data-link="ares-site" href="#" rel="noopener" target="_blank"
+                  ><span data-i18n="proj.ver-sitio">Ver sitio </span
+                  ><svg aria-hidden="true" class="icon"><use href="#i-arrow-up"></use></svg
+                ></a>
+              </div>
+            </article>
+            <article class="project-card tilt reveal" style="--d: 2">
+              <a aria-hidden="true" class="project-media project-media-logo" href="#inicio" tabindex="-1">
+                <img alt="" decoding="async" height="164" loading="lazy" src="assets/img/logo-dm.png" width="516" />
+              </a>
+              <div class="project-body">
+                <p class="project-kicker mono" data-i18n="proj.marca-personal-frontend">Marca personal · Frontend</p>
+                <h3><a data-i18n="proj.portfolio-profesional" href="#inicio">Portfolio Profesional</a></h3>
+                <p data-i18n="proj.este-sitio-identidad-visual">
+                  Este sitio: identidad visual DM, motion inspirado en Framer, accesible, SEO y sin dependencias para
+                  cargar al instante.
+                </p>
+                <ul class="chips chips-sm">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                  <li>Figma</li>
+                </ul>
+                <a
+                  class="link-arrow"
+                  data-link="portfolio-repo"
+                  href="https://github.com/diegomendocillareyes-coder"
+                  rel="noopener"
+                  target="_blank"
+                  ><span data-i18n="proj.ver-codigo">Ver código </span
+                  ><svg aria-hidden="true" class="icon"><use href="#i-arrow-up"></use></svg
+                ></a>
+              </div>
+            </article>
+          </div>
+          <!-- Secundarios: acordeón -->
+          <div class="accordion reveal" data-accordion="">
+            <h3 class="accordion-heading" data-i18n="proj.mas-proyectos">Más proyectos</h3>
+            <div class="acc-item">
+              <h4>
+                <button
+                  aria-controls="acc-odin"
+                  aria-expanded="false"
+                  class="acc-trigger"
+                  id="acc-odin-btn"
+                  type="button"
+                >
+                  <span class="acc-title"
+                    ><svg aria-hidden="true" class="icon"><use href="#i-layers"></use></svg
+                    ><span>ODIN Dental Management System</span></span
+                  >
+                  <span class="acc-meta mono" data-i18n="proj.sistema-de-gestion">Sistema de gestión</span>
+                  <svg aria-hidden="true" class="icon acc-chevron"><use href="#i-chevron"></use></svg>
+                </button>
+              </h4>
+              <div aria-labelledby="acc-odin-btn" class="acc-panel" hidden="" id="acc-odin" role="region">
+                <div class="acc-content">
+                  <p data-i18n="proj.sistema-de-gestion-para">
+                    Sistema de gestión para consultorios odontológicos: registro de pacientes, historial clínico, agenda
+                    de citas y control de tratamientos. Fue la base funcional que luego evolucionó hacia OdontoFlow AI.
+                  </p>
+                  <ul class="chips chips-sm">
+                    <li>PHP</li>
+                    <li>PostgreSQL</li>
+                    <li>JavaScript</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <h4>
+                <button
+                  aria-controls="acc-grow"
+                  aria-expanded="false"
+                  class="acc-trigger"
+                  id="acc-grow-btn"
+                  type="button"
+                >
+                  <span class="acc-title"
+                    ><svg aria-hidden="true" class="icon"><use href="#i-globe"></use></svg
+                    ><span>Grow Ambiental</span></span
+                  >
+                  <span class="acc-meta mono" data-i18n="proj.aplicacion-web">Aplicación web</span>
+                  <svg aria-hidden="true" class="icon acc-chevron"><use href="#i-chevron"></use></svg>
+                </button>
+              </h4>
+              <div aria-labelledby="acc-grow-btn" class="acc-panel" hidden="" id="acc-grow" role="region">
+                <div class="acc-content">
+                  <p data-i18n="proj.plataforma-web-con-enfoque">
+                    Plataforma web con enfoque ambiental para difundir iniciativas sostenibles y presentar servicios de
+                    forma clara y responsive.
+                  </p>
+                  <ul class="chips chips-sm">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <h4>
+                <button
+                  aria-controls="acc-java"
+                  aria-expanded="false"
+                  class="acc-trigger"
+                  id="acc-java-btn"
+                  type="button"
+                >
+                  <span class="acc-title"
+                    ><svg aria-hidden="true" class="icon"><use href="#i-code"></use></svg
+                    ><span data-i18n="proj.sistema-de-ordenamiento-java">Sistema de Ordenamiento Java</span></span
+                  >
+                  <span class="acc-meta mono" data-i18n="proj.algoritmos">Algoritmos</span>
+                  <svg aria-hidden="true" class="icon acc-chevron"><use href="#i-chevron"></use></svg>
+                </button>
+              </h4>
+              <div aria-labelledby="acc-java-btn" class="acc-panel" hidden="" id="acc-java" role="region">
+                <div class="acc-content">
+                  <p data-i18n="proj.aplicacion-en-java-que">
+                    Aplicación en Java que implementa y compara algoritmos de ordenamiento (burbuja, inserción,
+                    selección, quicksort, mergesort) midiendo su rendimiento sobre distintos volúmenes de datos.
+                  </p>
+                  <ul class="chips chips-sm">
+                    <li>Java</li>
+                    <li>POO</li>
+                    <li>Estructuras de datos</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <h4>
+                <button
+                  aria-controls="acc-mass"
+                  aria-expanded="false"
+                  class="acc-trigger"
+                  id="acc-mass-btn"
+                  type="button"
+                >
+                  <span class="acc-title"
+                    ><svg aria-hidden="true" class="icon"><use href="#i-db"></use></svg
+                    ><span data-i18n="proj.proyecto-base-de-datos">Proyecto Base de Datos Mass</span></span
+                  >
+                  <span class="acc-meta mono" data-i18n="proj.base-de-datos">Base de datos</span>
+                  <svg aria-hidden="true" class="icon acc-chevron"><use href="#i-chevron"></use></svg>
+                </button>
+              </h4>
+              <div aria-labelledby="acc-mass-btn" class="acc-panel" hidden="" id="acc-mass" role="region">
+                <div class="acc-content">
+                  <p data-i18n="proj.modelado-y-construccion-de">
+                    Modelado y construcción de una base de datos relacional para la operación de una cadena de tiendas
+                    tipo Mass: productos, inventario, ventas, proveedores y consultas de reporte.
+                  </p>
+                  <ul class="chips chips-sm">
+                    <li>PostgreSQL</li>
+                    <li>SQL</li>
+                    <li>Modelo E-R</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="acc-item">
+              <h4>
+                <button
+                  aria-controls="acc-otros"
+                  aria-expanded="false"
+                  class="acc-trigger"
+                  id="acc-otros-btn"
+                  type="button"
+                >
+                  <span class="acc-title"
+                    ><svg aria-hidden="true" class="icon"><use href="#i-cap"></use></svg
+                    ><span data-i18n="proj.otros-proyectos-academicos">Otros proyectos académicos</span></span
+                  >
+                  <span class="acc-meta mono">UTP</span>
+                  <svg aria-hidden="true" class="icon acc-chevron"><use href="#i-chevron"></use></svg>
+                </button>
+              </h4>
+              <div aria-labelledby="acc-otros-btn" class="acc-panel" hidden="" id="acc-otros" role="region">
+                <div class="acc-content">
+                  <p data-i18n="proj.proyectos-de-la-carrera">
+                    Proyectos de la carrera de Ingeniería de Sistemas e Informática en programación, redes, bases de
+                    datos y ciberseguridad. Puedes ver más en mi GitHub.
+                  </p>
+                  <a
+                    class="link-arrow"
+                    href="https://github.com/diegomendocillareyes-coder"
+                    rel="noopener"
+                    target="_blank"
+                    ><span data-i18n="proj.ver-github">Ver GitHub </span
+                    ><svg aria-hidden="true" class="icon"><use href="#i-arrow-up"></use></svg
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ============ STACK ============ -->
+      <section aria-labelledby="stack-title" class="section" id="stack">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow mono" data-i18n="stack.04-stack">04 · Stack</p>
+            <h2 class="section-title" data-i18n="case.tecnologias" id="stack-title">Tecnologías</h2>
+            <p class="section-lead" data-i18n="stack.herramientas-que-uso-para">
+              Herramientas que uso para pasar de la idea a un producto en producción.
+            </p>
+          </header>
+          <div class="stack-grid">
+            <article class="stack-card spotlight reveal">
+              <h3>
+                <svg aria-hidden="true" class="icon"><use href="#i-globe"></use></svg
+                ><span data-i18n="stack.desarrollo-web">Desarrollo Web</span>
+              </h3>
+              <ul class="chips">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>TypeScript</li>
+                <li>PHP</li>
+              </ul>
+            </article>
+            <article class="stack-card spotlight reveal" style="--d: 1">
+              <h3>
+                <svg aria-hidden="true" class="icon"><use href="#i-code"></use></svg><span>Software</span>
+              </h3>
+              <ul class="chips">
+                <li>Java</li>
+                <li>Python</li>
+              </ul>
+            </article>
+            <article class="stack-card spotlight reveal" style="--d: 2">
+              <h3>
+                <svg aria-hidden="true" class="icon"><use href="#i-db"></use></svg
+                ><span data-i18n="stack.bases-de-datos">Bases de Datos</span>
+              </h3>
+              <ul class="chips">
+                <li>PostgreSQL</li>
+                <li>Supabase</li>
+              </ul>
+            </article>
+            <article class="stack-card spotlight reveal stack-ai" style="--d: 1">
+              <h3>
+                <svg aria-hidden="true" class="icon"><use href="#i-sparkles"></use></svg
+                ><span data-i18n="stack.ia-y-automatizacion">IA y Automatización</span>
+              </h3>
+              <ul class="chips">
+                <li>n8n</li>
+                <li>Claude Code</li>
+                <li>Codex</li>
+                <li>OpenAI</li>
+                <li>Vibe Coding</li>
+              </ul>
+            </article>
+            <article class="stack-card spotlight reveal" style="--d: 2">
+              <h3>
+                <svg aria-hidden="true" class="icon"><use href="#i-plug"></use></svg
+                ><span data-i18n="stack.herramientas">Herramientas</span>
+              </h3>
+              <ul class="chips">
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>Vercel</li>
+                <li>Figma</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- ============ CERTIFICACIONES ============ -->
+      <section aria-labelledby="cert-title" class="section" id="certificaciones">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow mono" data-i18n="cert.05-certificaciones">05 · Certificaciones</p>
+            <h2 class="section-title" data-i18n="nav.certificaciones" id="cert-title">Certificaciones</h2>
+            <p class="section-lead" data-i18n="cert.formacion-verificable-que-complementa">
+              Formación verificable que complementa la carrera universitaria.
+            </p>
+          </header>
+          <div class="certs">
+            <article class="cert-card tilt reveal">
+              <div class="cert-thumb">
+                <img
+                  alt="Certificado Universidad Desarrollo Web - FrontEnd Web Developer emitido por Udemy a Diego Mendocilla Reyes"
+                  data-i18n-attr="alt:cert.certificado-universidad-desarrollo-web"
+                  decoding="async"
+                  height="670"
+                  loading="lazy"
+                  src="assets/certs/frontend-web-developer-udemy.webp"
+                  width="900"
+                />
+              </div>
+              <div class="cert-body">
+                <p class="cert-issuer mono" data-i18n="cert.udemy-dic-2026-30">Udemy · Dic 2026 · 30.5 h</p>
+                <h3>FrontEnd Web Developer</h3>
+                <div class="cert-links">
+                  <a
+                    class="link-arrow"
+                    href="assets/certs/frontend-web-developer-udemy.pdf"
+                    rel="noopener"
+                    target="_blank"
+                    ><svg aria-hidden="true" class="icon"><use href="#i-file"></use></svg
+                    ><span data-i18n="cert.ver-pdf">Ver PDF</span></a
+                  >
+                  <a
+                    class="link-arrow"
+                    href="https://ude.my/UC-778050c7-600f-4caf-831d-bb06c0deabef"
+                    rel="noopener"
+                    target="_blank"
+                    ><span data-i18n="cert.verificar">Verificar </span
+                    ><svg aria-hidden="true" class="icon"><use href="#i-arrow-up"></use></svg
+                  ></a>
+                </div>
+              </div>
+            </article>
+            <article class="cert-card tilt reveal" style="--d: 1">
+              <div class="cert-thumb">
+                <img
+                  alt="Certificado Python Essentials 1 de Cisco Networking Academy a nombre de Diego Valentino Mendocilla Reyes"
+                  data-i18n-attr="alt:cert.certificado-python-essentials-1"
+                  decoding="async"
+                  height="610"
+                  loading="lazy"
+                  src="assets/certs/python-essentials-1-cisco.webp"
+                  width="900"
+                />
+              </div>
+              <div class="cert-body">
+                <p class="cert-issuer mono" data-i18n="cert.cisco-networking-academy-sep">
+                  Cisco Networking Academy · Sep 2026
+                </p>
+                <h3>Python Essentials 1</h3>
+                <div class="cert-links">
+                  <a class="link-arrow" href="assets/certs/python-essentials-1-cisco.pdf" rel="noopener" target="_blank"
+                    ><svg aria-hidden="true" class="icon"><use href="#i-file"></use></svg
+                    ><span data-i18n="cert.ver-pdf">Ver PDF</span></a
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="cert-card tilt reveal" style="--d: 2">
+              <div class="cert-thumb">
+                <img
+                  alt="Certificado Python Essentials 2 de Cisco Networking Academy a nombre de Diego Valentino Mendocilla Reyes"
+                  data-i18n-attr="alt:cert.certificado-python-essentials-2"
+                  decoding="async"
+                  height="610"
+                  loading="lazy"
+                  src="assets/certs/python-essentials-2-cisco.webp"
+                  width="900"
+                />
+              </div>
+              <div class="cert-body">
+                <p class="cert-issuer mono" data-i18n="cert.cisco-networking-academy-sep">
+                  Cisco Networking Academy · Sep 2026
+                </p>
+                <h3>Python Essentials 2</h3>
+                <div class="cert-links">
+                  <a class="link-arrow" href="assets/certs/python-essentials-2-cisco.pdf" rel="noopener" target="_blank"
+                    ><svg aria-hidden="true" class="icon"><use href="#i-file"></use></svg
+                    ><span data-i18n="cert.ver-pdf">Ver PDF</span></a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="accordion reveal" data-accordion="">
+            <div class="acc-item">
+              <h3>
+                <button
+                  aria-controls="acc-certs"
+                  aria-expanded="false"
+                  class="acc-trigger"
+                  id="acc-certs-btn"
+                  type="button"
+                >
+                  <span class="acc-title"
+                    ><svg aria-hidden="true" class="icon"><use href="#i-shield"></use></svg
+                    ><span data-i18n="cert.mas-certificaciones">Más certificaciones</span></span
+                  >
+                  <span class="acc-meta mono" data-i18n="cert.5-en-curso">5 + en curso</span>
+                  <svg aria-hidden="true" class="icon acc-chevron"><use href="#i-chevron"></use></svg>
+                </button>
+              </h3>
+              <div aria-labelledby="acc-certs-btn" class="acc-panel" hidden="" id="acc-certs" role="region">
+                <ul class="cert-list acc-content">
+                  <li>
+                    <span
+                      ><b data-i18n="cert.introduccion-a-la-ciberseguridad">Introducción a la Ciberseguridad</b
+                      ><small class="mono" data-i18n="cert.cisco-utp-ago-2026">Cisco · UTP · Ago 2026</small></span
+                    ><a
+                      class="link-arrow"
+                      href="assets/certs/introduccion-ciberseguridad-cisco.pdf"
+                      rel="noopener"
+                      target="_blank"
+                      ><span data-i18n="cert.pdf">PDF </span
+                      ><svg aria-hidden="true" class="icon"><use href="#i-arrow-up"></use></svg
+                    ></a>
+                  </li>
+                  <li>
+                    <span
+                      ><b data-i18n="cert.ccna-introduccion-a-las">CCNA: Introducción a las Redes</b
+                      ><small class="mono" data-i18n="cert.cisco-utp-jul-2026">Cisco · UTP · Jul 2026</small></span
+                    ><a
+                      class="link-arrow"
+                      href="assets/certs/ccna-introduccion-redes-cisco.pdf"
+                      rel="noopener"
+                      target="_blank"
+                      ><span data-i18n="cert.pdf">PDF </span
+                      ><svg aria-hidden="true" class="icon"><use href="#i-arrow-up"></use></svg
+                    ></a>
+                  </li>
+                  <li>
+                    <span
+                      ><b data-i18n="cert.seguridad-de-terminales">Seguridad de Terminales</b
+                      ><small class="mono" data-i18n="cert.cisco-utp-oct-2026">Cisco · UTP · Oct 2026</small></span
+                    ><a
+                      class="link-arrow"
+                      href="assets/certs/seguridad-terminales-cisco.pdf"
+                      rel="noopener"
+                      target="_blank"
+                      ><span data-i18n="cert.pdf">PDF </span
+                      ><svg aria-hidden="true" class="icon"><use href="#i-arrow-up"></use></svg
+                    ></a>
+                  </li>
+                  <li>
+                    <span
+                      ><b data-i18n="cert.defensa-de-la-red">Defensa de la Red</b
+                      ><small class="mono" data-i18n="cert.cisco-utp-nov-2026">Cisco · UTP · Nov 2026</small></span
+                    ><a
+                      class="link-arrow"
+                      href="assets/certs/defensa-de-la-red-cisco.pdf"
+                      rel="noopener"
+                      target="_blank"
+                      ><span data-i18n="cert.pdf">PDF </span
+                      ><svg aria-hidden="true" class="icon"><use href="#i-arrow-up"></use></svg
+                    ></a>
+                  </li>
+                  <li>
+                    <span
+                      ><b data-i18n="cert.excel-para-la-empresa">Excel para la Empresa</b
+                      ><small class="mono" data-i18n="cert.udemy-ago-2026">Udemy · Ago 2026</small></span
+                    ><a
+                      class="link-arrow"
+                      href="assets/certs/excel-para-la-empresa-udemy.pdf"
+                      rel="noopener"
+                      target="_blank"
+                      ><span data-i18n="cert.pdf">PDF </span
+                      ><svg aria-hidden="true" class="icon"><use href="#i-arrow-up"></use></svg
+                    ></a>
+                  </li>
+                  <li class="cert-future">
+                    <span
+                      ><b data-i18n="cert.futuras-certificaciones">Futuras certificaciones</b
+                      ><small class="mono" data-i18n="cert.en-preparacion-2027">En preparación · 2027</small></span
+                    ><span class="tag" data-i18n="cert.proximamente">Próximamente</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ============ SOBRE MÍ + PROCESO ============ -->
+      <section aria-labelledby="about-title" class="section" id="sobre-mi">
+        <div class="container about">
+          <div class="about-copy reveal">
+            <p class="eyebrow mono" data-i18n="about.06-sobre-mi">06 · Sobre mí</p>
+            <h2 class="section-title" data-i18n="about.ingenieria-con-mentalidad-de" id="about-title">
+              Ingeniería con mentalidad de producto
+            </h2>
+            <p data-i18n="about.soy-diego-mendocilla-reyes">
+              Soy <strong>Diego Mendocilla Reyes</strong>, tengo 20 años y curso el
+              <strong>XII ciclo de Ingeniería de Sistemas e Informática</strong> en la Universidad Tecnológica del Perú.
+            </p>
+            <p data-i18n="about.me-enfoco-en-construir">
+              Me enfoco en construir soluciones que se usen de verdad: sistemas de gestión, aplicaciones web y
+              automatizaciones con IA que ahorran tiempo y hacen crecer a los negocios. Combino la base técnica de la
+              carrera con herramientas modernas de IA para entregar más rápido sin sacrificar calidad.
+            </p>
+            <ul class="about-facts">
+              <li>
+                <svg aria-hidden="true" class="icon"><use href="#i-cap"></use></svg
+                ><span
+                  ><b data-i18n="about.universidad-tecnologica-del-peru">Universidad Tecnológica del Perú</b
+                  ><small data-i18n="about.ing-de-sistemas-e">Ing. de Sistemas e Informática · XII ciclo</small></span
+                >
+              </li>
+              <li>
+                <svg aria-hidden="true" class="icon"><use href="#i-target"></use></svg
+                ><span
+                  ><b data-i18n="about.enfoque">Enfoque</b
+                  ><small data-i18n="about.clinicas-pymes-y-negocios"
+                    >Clínicas, pymes y negocios que quieren automatizar</small
+                  ></span
+                >
+              </li>
+            </ul>
+          </div>
+          <ol
+            aria-label="Cómo trabajo"
+            class="process reveal"
+            data-i18n-attr="aria-label:about.como-trabajo"
+            style="--d: 1"
+          >
+            <li>
+              <span class="p-num mono">01</span>
+              <div>
+                <b data-i18n="about.descubrir">Descubrir</b>
+                <p data-i18n="about.entiendo-el-proceso-actual">
+                  Entiendo el proceso actual y dónde se pierde tiempo o dinero.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="p-num mono">02</span>
+              <div>
+                <b data-i18n="about.disenar">Diseñar</b>
+                <p data-i18n="about.prototipo-en-figma-y">Prototipo en Figma y defino datos, flujos e integraciones.</p>
+              </div>
+            </li>
+            <li>
+              <span class="p-num mono">03</span>
+              <div>
+                <b data-i18n="about.construir">Construir</b>
+                <p data-i18n="about.desarrollo-iterativo-con-entregas">
+                  Desarrollo iterativo con entregas cortas y demos reales.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="p-num mono">04</span>
+              <div>
+                <b data-i18n="about.automatizar-y-medir">Automatizar y medir</b>
+                <p data-i18n="about.conecto-ia-y-apis">Conecto IA y APIs, despliego y mido resultados.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <!-- ============ CONTACTO ============ -->
+      <section aria-labelledby="contact-title" class="section contact" id="contacto">
+        <div class="container">
+          <div class="contact-card reveal">
+            <div aria-hidden="true" class="contact-glow"></div>
+            <p class="eyebrow mono" data-i18n="contact.07-contacto">07 · Contacto</p>
+            <h2 class="contact-title" data-i18n="contact.tienes-un-proceso-que" id="contact-title">
+              ¿Tienes un proceso que <span class="text-gradient">automatizar</span>?
+            </h2>
+            <p class="section-lead" data-i18n="contact.cuentame-tu-idea-o">
+              Cuéntame tu idea o el problema que quieres resolver. Respondo en menos de 24 horas.
+            </p>
+            <div class="contact-ctas">
+              <!-- TODO: reemplaza 51XXXXXXXXX por tu número de WhatsApp con código de país -->
+              <a
+                class="btn btn-primary btn-lg magnetic"
+                data-link="whatsapp"
+                href="https://wa.me/51XXXXXXXXX?text=Hola%20Diego%2C%20vi%20tu%20portfolio%20y%20quiero%20conversar%20sobre%20un%20proyecto."
+                rel="noopener"
+                target="_blank"
+              >
+                <svg aria-hidden="true" class="icon"><use href="#i-whatsapp"></use></svg
+                ><span data-i18n="contact.escribeme-por-whatsapp"> Escríbeme por WhatsApp </span></a
+              >
+              <button class="btn btn-ghost btn-lg magnetic" data-copy="diegovalentinomr@gmail.com" type="button">
+                <svg aria-hidden="true" class="icon"><use href="#i-copy"></use></svg>
+                <span data-copy-label="">diegovalentinomr@gmail.com</span>
+              </button>
+                <a
+                class="btn btn-ghost btn-lg magnetic"
+                href="assets/docs/CV_Diego_Mendocilla.pdf"
+                download="CV_Diego_Mendocilla.pdf"
+                type="application/pdf"
+              >
+                <svg aria-hidden="true" class="icon"><use href="#i-download"></use></svg>
+                <span data-i18n="contact.descargar-cv">Descargar CV</span>
+              </a>
+            </div>
+            <ul aria-label="Redes" class="socials" data-i18n-attr="aria-label:contact.redes">
+              <li>
+                <a
+                  aria-label="GitHub"
+                  data-tip="GitHub"
+                  href="https://github.com/diegomendocillareyes-coder"
+                  rel="noopener"
+                  target="_blank"
+                  ><svg aria-hidden="true" class="icon"><use href="#i-github"></use></svg
+                ></a>
+              </li>
+              <!-- TODO: reemplaza por tu URL de LinkedIn -->
+              <li>
+                <a
+                  aria-label="LinkedIn"
+                  data-link="linkedin"
+                  data-tip="LinkedIn"
+                  href="https://www.linkedin.com/"
+                  rel="noopener"
+                  target="_blank"
+                  ><svg aria-hidden="true" class="icon"><use href="#i-linkedin"></use></svg
+                ></a>
+              </li>
+              <li>
+                <a
+                  aria-label="Enviar correo"
+                  data-i18n-attr="aria-label:contact.enviar-correo;data-tip:contact.enviar-correo"
+                  data-tip="Enviar correo"
+                  href="mailto:diegovalentinomr@gmail.com"
+                  ><svg aria-hidden="true" class="icon"><use href="#i-mail"></use></svg
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a
+          aria-label="Volver al inicio"
+          class="brand"
+          data-i18n-attr="aria-label:footer.volver-al-inicio"
+          href="#inicio"
+        >
+          <img alt="" class="brand-logo" height="64" loading="lazy" src="assets/img/logo-dm-sm.png" width="200" />
+        </a>
+        <p class="muted small">
+          <span>© </span><span data-year="">2027</span>
+          <span data-i18n="footer.diego-mendocilla-reyes-hecho"
+            >Diego Mendocilla Reyes · Hecho a mano con HTML, CSS y JS.</span
+          >
+        </p>
+        <p class="muted small mono" data-i18n="footer.pulsa-ctrl-k-para">
+          Pulsa <kbd>Ctrl</kbd> + <kbd>K</kbd> para navegar
+        </p>
+      </div>
+    </footer>
+    <!-- ============ COMMAND PALETTE ============ -->
+    <dialog aria-label="Buscador rápido" class="cmdk" data-i18n-attr="aria-label:nav.buscador-rapido" id="cmdk">
+      <div class="cmdk-box">
+        <div class="cmdk-input-wrap">
+          <svg aria-hidden="true" class="icon"><use href="#i-command"></use></svg>
+          <input
+            aria-controls="cmdk-list"
+            aria-label="Buscar sección o acción"
+            autocomplete="off"
+            class="cmdk-input"
+            data-i18n-attr="aria-label:cmdk.buscar-seccion-o-accion;placeholder:cmdk.ir-a-una-seccion"
+            placeholder="Ir a una sección o acción…"
+            type="text"
+          />
+          <kbd>Esc</kbd>
+        </div>
+        <ul class="cmdk-list" id="cmdk-list" role="listbox">
+          <li data-href="#soluciones" role="option">
+            <svg aria-hidden="true" class="icon"><use href="#i-sparkles"></use></svg
+            ><span data-i18n="sol.soluciones-que-puedo-construir">Soluciones que puedo construir</span>
+          </li>
+          <li data-href="#odontoflow" role="option">
+            <svg aria-hidden="true" class="icon"><use href="#i-bot"></use></svg
+            ><span data-i18n="cmdk.caso-odontoflow-ai">Caso OdontoFlow AI</span>
+          </li>
+          <li data-href="#proyectos" role="option">
+            <svg aria-hidden="true" class="icon"><use href="#i-layers"></use></svg
+            ><span data-i18n="nav.proyectos">Proyectos</span>
+          </li>
+          <li data-href="#stack" role="option">
+            <svg aria-hidden="true" class="icon"><use href="#i-code"></use></svg
+            ><span data-i18n="case.tecnologias">Tecnologías</span>
+          </li>
+          <li data-href="#certificaciones" role="option">
+            <svg aria-hidden="true" class="icon"><use href="#i-shield"></use></svg
+            ><span data-i18n="nav.certificaciones">Certificaciones</span>
+          </li>
+          <li data-href="#sobre-mi" role="option">
+            <svg aria-hidden="true" class="icon"><use href="#i-cap"></use></svg
+            ><span data-i18n="nav.sobre-mi">Sobre mí</span>
+          </li>
+          <li data-href="#contacto" role="option">
+            <svg aria-hidden="true" class="icon"><use href="#i-mail"></use></svg
+            ><span data-i18n="cmdk.contacto">Contacto</span>
+          </li>
+          <li data-action="copy-email" role="option">
+            <svg aria-hidden="true" class="icon"><use href="#i-copy"></use></svg
+            ><span data-i18n="cmdk.copiar-correo">Copiar correo</span>
+          </li>
+          <li data-external="" data-href="https://github.com/diegomendocillareyes-coder" role="option">
+            <svg aria-hidden="true" class="icon"><use href="#i-github"></use></svg
+            ><span data-i18n="cmdk.abrir-github">Abrir GitHub</span>
+          </li>
+        </ul>
+      </div>
+    </dialog>
+    <div aria-live="polite" class="toast" data-toast="" role="status"></div>
+    <script defer="" src="script.js"></script>
+  </body>
+</html>

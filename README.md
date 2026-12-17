@@ -1,4 +1,4 @@
-# 💻 Diego Mendocilla | Portfolio Profesional
+# 💻 Diego Mendocilla | Portafolio Profesional
 
 <p align="center">
   **Desarrollador de Software | Estudiante de Ingeniería de Sistemas**

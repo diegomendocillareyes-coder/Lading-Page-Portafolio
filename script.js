@@ -161,11 +161,11 @@
       "about.05-sobre-mi": "05 · Sobre mí",
       "about.ingenieria-con-mentalidad-de": "Ingeniería con mentalidad de producto",
       "about.soy-diego-mendocilla-reyes":
-        "Soy <strong>Diego Mendocilla Reyes</strong>, tengo 20 años y curso el <strong>XII ciclo de Ingeniería de Sistemas e Informática</strong> en la Universidad Tecnológica del Perú.",
+        "Soy <strong>Diego Mendocilla Reyes</strong>, tengo 20 años y curso el <strong>XIII ciclo de Ingeniería de Sistemas e Informática</strong> en la Universidad Tecnológica del Perú.",
       "about.me-enfoco-en-construir":
         "Me enfoco en construir soluciones que se usen de verdad: sistemas de gestión, aplicaciones web y automatizaciones con IA que ahorran tiempo y hacen crecer a los negocios. Combino la base técnica de la carrera con herramientas modernas de IA para entregar más rápido sin sacrificar calidad.",
       "about.universidad-tecnologica-del-peru": "Universidad Tecnológica del Perú",
-      "about.ing-de-sistemas-e": "Ing. de Sistemas e Informática · XII ciclo",
+      "about.ing-de-sistemas-e": "Ing. de Sistemas e Informática · XIII ciclo",
       "about.enfoque": "Enfoque",
       "about.clinicas-pymes-y-negocios": "Clínicas, pymes y negocios que quieren automatizar",
       "about.descubrir": "Descubrir",
@@ -350,11 +350,11 @@
       "about.05-sobre-mi": "05 · About me",
       "about.ingenieria-con-mentalidad-de": "Engineering with a product mindset",
       "about.soy-diego-mendocilla-reyes":
-        "I'm <strong>Diego Mendocilla Reyes</strong>, I'm 20 years old and I'm in the <strong>12th semester of Systems and Computer Engineering</strong> at Universidad Tecnológica del Perú.",
+        "I'm <strong>Diego Mendocilla Reyes</strong>, I'm 20 years old and I'm in the <strong>13th semester of Systems and Computer Engineering</strong> at Universidad Tecnológica del Perú.",
       "about.me-enfoco-en-construir":
         "I focus on building solutions people actually use: management systems, web applications and AI automations that save time and help businesses grow. I combine the technical foundation of my degree with modern AI tools to ship faster without sacrificing quality.",
       "about.universidad-tecnologica-del-peru": "Universidad Tecnológica del Perú",
-      "about.ing-de-sistemas-e": "Systems and Computer Eng. · 12th semester",
+      "about.ing-de-sistemas-e": "Systems and Computer Eng. · 13th semester",
       "about.enfoque": "Focus",
       "about.clinicas-pymes-y-negocios": "Clinics, SMBs and businesses that want to automate",
       "about.descubrir": "Discover",

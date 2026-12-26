@@ -4,7 +4,7 @@
 
 El sitio no es un "CV en HTML". Es una **landing de producto personal**: su trabajo es que, en menos de 10 segundos, un reclutador o un dueño de negocio entienda **qué construye Diego, para quién y con qué prueba**.
 
-Posicionamiento: *Desarrollador de software que construye sistemas de gestión, aplicaciones web y automatizaciones con IA para negocios reales.* El ángulo "futuro Ingeniero de Sistemas" aporta credibilidad formal (UTP, XII ciclo) sin convertirse en el titular.
+Posicionamiento: *Desarrollador de software que construye sistemas de gestión, aplicaciones web y automatizaciones con IA para negocios reales.* El ángulo "futuro Ingeniero de Sistemas" aporta credibilidad formal (UTP, XIII ciclo) sin convertirse en el titular.
 
 ## 2. Audiencias y qué necesita cada una
 

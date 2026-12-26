@@ -56,6 +56,8 @@ El objetivo es mostrar mi capacidad para diseñar y desarrollar soluciones tecno
 | Proyecto | Descripción |
 |---|---|
 | OdontoFlow AI | Recepcionista virtual con IA para clínicas dentales. |
+| CuadraFácil | PWA offline de ventas diarias para puestos de mercado. |
+| El Berrinche | Landing page con carta digital para un restaurante. |
 | Seguridad Ares | Sitio web corporativo para una empresa de seguridad. |
 | ODIN Dental | Sistema de gestión para consultorios odontológicos. |
 | Grow Ambiental | Plataforma web de enfoque ambiental. |

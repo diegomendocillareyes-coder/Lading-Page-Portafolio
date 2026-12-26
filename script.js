@@ -10,6 +10,8 @@
     "odontoflow-demo": "https://odontoflow-one.vercel.app/",
     "odontoflow-repo": "https://github.com/diegomendocillareyes-coder/odontoflow",
     "ares-site": "https://seguridad-total-ares.vercel.app/",
+    "cuadrafacil-repo": "https://github.com/diegomendocillareyes-coder/CuadraFacil",
+    "berrinche-site": "https://el-berrinche.vercel.app/",
     "portfolio-repo": "https://github.com/diegomendocillareyes-coder/Lading-Page-Portafolio",
     whatsapp: "https://wa.me/51956230545?text=Hola%20Diego", // ej. 'https://wa.me/51956230545?text=Hola%20Diego'
     linkedin: "https://www.linkedin.com/in/diego-mendocilla/",
@@ -135,6 +137,12 @@
       "proj.recepcionista-virtual-con-ia":
         "Recepcionista virtual con IA para clínicas dentales: WhatsApp 24/7, agenda y cobros automáticos.",
       "proj.ver-caso-completo": "Ver caso completo",
+      "proj.pwa-offline-ventas": "PWA · Offline · Ventas",
+      "proj.pwa-de-ventas-diarias":
+        "PWA de ventas diarias para puestos de mercado: funciona sin internet, sincroniza con Supabase y exporta el reporte del día como imagen para WhatsApp.",
+      "proj.landing-restaurante": "Landing page · Restaurante",
+      "proj.landing-para-restaurante":
+        "Landing para un restaurante de Trujillo: carta digital que cambia según el horario, promociones, dos sedes y contacto directo por WhatsApp.",
       "proj.web-corporativa-cliente-real": "Web corporativa · Cliente real",
       "proj.sitio-corporativo-para-ares":
         "Sitio corporativo para Ares Seguridad Total S.A.C.: catálogo de productos y servicios, cotizaciones y presencia digital profesional.",
@@ -363,6 +371,12 @@
       "proj.recepcionista-virtual-con-ia":
         "AI virtual receptionist for dental clinics: 24/7 WhatsApp, scheduling and automated payments.",
       "proj.ver-caso-completo": "View full case study",
+      "proj.pwa-offline-ventas": "PWA · Offline · Sales",
+      "proj.pwa-de-ventas-diarias":
+        "Daily sales PWA for market stalls: works offline, syncs with Supabase and exports the day's report as an image for WhatsApp.",
+      "proj.landing-restaurante": "Landing page · Restaurant",
+      "proj.landing-para-restaurante":
+        "Landing page for a restaurant in Trujillo: digital menu that changes with the time of day, promotions, two locations and direct WhatsApp contact.",
       "proj.web-corporativa-cliente-real": "Corporate website · Real client",
       "proj.sitio-corporativo-para-ares":
         "Corporate website for Ares Seguridad Total S.A.C.: product and service catalog, quote requests and a professional digital presence.",

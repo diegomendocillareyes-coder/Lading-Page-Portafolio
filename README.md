@@ -44,7 +44,6 @@ El objetivo es mostrar mi capacidad para diseñar y desarrollar soluciones tecno
 
 - **Inicio:** presentación profesional y propuesta de valor.
 - **Soluciones:** desarrollo web, sistemas de gestión y automatizaciones.
-- **OdontoFlow AI:** presentación de un caso de automatización con inteligencia artificial.
 - **Proyectos:** recopilación de proyectos destacados.
 - **Tecnologías:** herramientas y lenguajes utilizados.
 - **Certificaciones:** formación complementaria.
@@ -55,7 +54,9 @@ El objetivo es mostrar mi capacidad para diseñar y desarrollar soluciones tecno
 
 | Proyecto | Descripción |
 |---|---|
-| OdontoFlow AI | Recepcionista virtual con IA para clínicas dentales. |
+| OdontoFlow AI | Landing y propuesta de recepcionista virtual con IA para clínicas dentales. |
+| CuadraFácil | PWA offline de ventas diarias para puestos de mercado. |
+| El Berrinche | Landing page con carta digital para un restaurante. |
 | Seguridad Ares | Sitio web corporativo para una empresa de seguridad. |
 | ODIN Dental | Sistema de gestión para consultorios odontológicos. |
 | Grow Ambiental | Plataforma web de enfoque ambiental. |

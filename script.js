@@ -8,7 +8,6 @@
   /* ---------- Configuración de enlaces ----------*/
   const LINKS = {
     "odontoflow-demo": "https://odontoflow-one.vercel.app/",
-    "odontoflow-repo": "https://github.com/diegomendocillareyes-coder/odontoflow",
     "ares-site": "https://seguridad-total-ares.vercel.app/",
     "cuadrafacil-repo": "https://github.com/diegomendocillareyes-coder/CuadraFacil",
     "berrinche-site": "https://el-berrinche.vercel.app/",
@@ -48,7 +47,7 @@
         'Construyo software que <span class="text-gradient">optimiza negocios.</span>',
       "hero.aplicaciones-web-sistemas-de":
         "Aplicaciones web, sistemas de gestión y automatizaciones inteligentes que ayudan a empresas y negocios a <strong>optimizar procesos</strong> y <strong>mejorar su presencia digital</strong>.",
-      "hero.ver-caso-odontoflow-ai": "Ver caso OdontoFlow AI",
+      "hero.ver-proyectos": "Ver proyectos",
       "hero.hablemos-de-tu-proyecto": "Hablemos de tu proyecto",
       "hero.proyectos-construidos": "proyectos construidos",
       "hero.certificaciones": "certificaciones",
@@ -88,55 +87,15 @@
       "sol.integraciones-con-apis-y": "Integraciones con APIs y Bases de Datos",
       "sol.conecto-tus-herramientas-pagos":
         "Conecto tus herramientas (pagos, CRM, hojas de cálculo, mensajería) con bases de datos PostgreSQL / Supabase para que la información fluya sola.",
-      "case.02-caso-principal": "02 · Caso principal",
-      "case.odontoflow-ai": 'OdontoFlow <span class="text-gradient">AI</span>',
-      "case.recepcionista-virtual-con-ia":
-        "Recepcionista virtual con IA para clínicas dentales: atiende WhatsApp 24/7, agenda citas y gestiona reservas con Yape y Plin automáticamente.",
-      "case.ver-demo": "Ver demo",
-      "case.repositorio": "Repositorio",
-      "case.landing-de-producto-odontoflow": "Landing de producto · OdontoFlow AI",
-      "case.problema": "Problema",
-      "case.pacientes-que-se-pierden": "Pacientes que se pierden por no responder a tiempo",
-      "case.las-clinicas-reciben-consultas":
-        "Las clínicas reciben consultas por WhatsApp a toda hora, incluso fuera del horario de atención.",
-      "case.la-recepcion-se-satura": "La recepción se satura: mensajes, audios, reprogramaciones y cobros manuales.",
-      "case.cada-mensaje-sin-respuesta": "Cada mensaje sin respuesta es una cita que se va a la competencia.",
-      "case.solucion": "Solución",
-      "case.una-recepcionista-virtual-que": "Una recepcionista virtual que nunca duerme",
-      "case.atiende-mensajes-y-audios": "Atiende mensajes y audios de WhatsApp 24/7 con lenguaje natural.",
-      "case.consulta-disponibilidad-real-y": "Consulta disponibilidad real y agenda citas en el sistema.",
-      "case.gestiona-el-pago-de": "Gestiona el pago de reservas con Yape y Plin y envía recordatorios.",
-      "case.panel-para-que-la": "Panel para que la clínica vea citas, pacientes y conversaciones.",
-      "case.caso-de-uso-clinica": "Caso de uso · Clínica Sonrisa",
-      "case.el-paciente-escribe": "El paciente escribe",
-      "case.envia-un-audio-pidiendo": "Envía un audio pidiendo una limpieza para mañana.",
-      "case.la-ia-entiende-y": "La IA entiende y responde",
-      "case.transcribe-el-audio-detecta": "Transcribe el audio, detecta la intención y ofrece horarios libres.",
-      "case.reserva-y-pago": "Reserva y pago",
-      "case.el-paciente-elige-10":
-        "El paciente elige 10:00 y paga la reserva por Yape. Se registra en la base de datos.",
-      "case.recordatorio-automatico": "Recordatorio automático",
-      "case.al-dia-siguiente-recibe": "Al día siguiente recibe un recordatorio y la clínica ve la cita en su panel.",
       "case.tecnologias": "Tecnologías",
-      "case.arquitectura-webhook-de-whatsapp":
-        "Arquitectura: webhook de WhatsApp → orquestación en n8n → LLM para intención y respuesta → Supabase como fuente de verdad de citas y pacientes → panel web.",
-      "case.resultados-esperados": "Resultados esperados",
-      "case.atencion-sin-depender-del": "atención sin depender del horario de recepción",
-      "case.1-min": "&lt; 1 min",
-      "case.tiempo-de-respuesta-objetivo": "tiempo de respuesta objetivo por mensaje",
-      "case.menos-ausencias": "Menos ausencias",
-      "case.gracias-a-reservas-pagadas": "gracias a reservas pagadas y recordatorios",
-      "case.configuracion-en-24-h": "Configuración en 24 h",
-      "case.sin-instalar-nada-en": "sin instalar nada en la clínica",
-      "case.metas-de-diseno-del": "Metas de diseño del producto; se validarán con clínicas piloto.",
-      "proj.03-proyectos": "03 · Proyectos",
+      "proj.02-proyectos": "02 · Proyectos",
       "proj.proyectos-destacados": "Proyectos destacados",
       "proj.productos-reales-construidos-de":
         "Productos reales construidos de punta a punta: diseño, desarrollo, datos y despliegue.",
-      "proj.saas-ia-salud": "SaaS · IA · Salud",
-      "proj.recepcionista-virtual-con-ia":
-        "Recepcionista virtual con IA para clínicas dentales: WhatsApp 24/7, agenda y cobros automáticos.",
-      "proj.ver-caso-completo": "Ver caso completo",
+      "proj.landing-saas-salud": "Landing page · Propuesta SaaS",
+      "proj.landing-para-odontoflow":
+        "Landing para una recepcionista virtual con IA dirigida a clínicas dentales, con el flujo de automatización propuesto: WhatsApp, n8n, IA y Supabase.",
+      "proj.ver-demo": "Ver demo",
       "proj.pwa-offline-ventas": "PWA · Offline · Ventas",
       "proj.pwa-de-ventas-diarias":
         "PWA de ventas diarias para puestos de mercado: funciona sin internet, sincroniza con Supabase y exporta el reporte del día como imagen para WhatsApp.",
@@ -171,13 +130,13 @@
       "proj.proyectos-de-la-carrera":
         "Proyectos de la carrera de Ingeniería de Sistemas e Informática en programación, redes, bases de datos y ciberseguridad. Puedes ver más en mi GitHub.",
       "proj.ver-github": "Ver GitHub",
-      "stack.04-stack": "04 · Stack",
+      "stack.03-stack": "03 · Stack",
       "stack.herramientas-que-uso-para": "Herramientas que uso para pasar de la idea a un producto en producción.",
       "stack.desarrollo-web": "Desarrollo Web",
       "stack.bases-de-datos": "Bases de Datos",
       "stack.ia-y-automatizacion": "IA y Automatización",
       "stack.herramientas": "Herramientas",
-      "cert.05-certificaciones": "05 · Certificaciones",
+      "cert.04-certificaciones": "04 · Certificaciones",
       "cert.formacion-verificable-que-complementa": "Formación verificable que complementa la carrera universitaria.",
       "cert.udemy-dic-2026-30": "Udemy · Dic 2026 · 30.5 h",
       "cert.ver-pdf": "Ver PDF",
@@ -199,7 +158,7 @@
       "cert.futuras-certificaciones": "Futuras certificaciones",
       "cert.en-preparacion-2027": "En preparación · 2027",
       "cert.proximamente": "Próximamente",
-      "about.06-sobre-mi": "06 · Sobre mí",
+      "about.05-sobre-mi": "05 · Sobre mí",
       "about.ingenieria-con-mentalidad-de": "Ingeniería con mentalidad de producto",
       "about.soy-diego-mendocilla-reyes":
         "Soy <strong>Diego Mendocilla Reyes</strong>, tengo 20 años y curso el <strong>XII ciclo de Ingeniería de Sistemas e Informática</strong> en la Universidad Tecnológica del Perú.",
@@ -217,7 +176,7 @@
       "about.desarrollo-iterativo-con-entregas": "Desarrollo iterativo con entregas cortas y demos reales.",
       "about.automatizar-y-medir": "Automatizar y medir",
       "about.conecto-ia-y-apis": "Conecto IA y APIs, despliego y mido resultados.",
-      "contact.07-contacto": "07 · Contacto",
+      "contact.06-contacto": "06 · Contacto",
       "contact.tienes-un-proceso-que": '¿Tienes un proceso que <span class="text-gradient">automatizar</span>?',
       "contact.cuentame-tu-idea-o":
         "Cuéntame tu idea o el problema que quieres resolver. Respondo en menos de 24 horas.",
@@ -225,7 +184,6 @@
       "contact.descargar-cv": "Descargar CV",
       "footer.diego-mendocilla-reyes-hecho": "Diego Mendocilla Reyes · Hecho a mano con HTML, CSS y JS.",
       "footer.pulsa-ctrl-k-para": "Pulsa <kbd>Ctrl</kbd> + <kbd>K</kbd> para navegar",
-      "cmdk.caso-odontoflow-ai": "Caso OdontoFlow AI",
       "cmdk.contacto": "Contacto",
       "cmdk.copiar-correo": "Copiar correo",
       "cmdk.abrir-github": "Abrir GitHub",
@@ -239,8 +197,6 @@
       "hero.datos-rapidos": "Datos rápidos",
       "hero.ir-a-soluciones": "Ir a soluciones",
       "misc.tecnologias-con-las-que": "Tecnologías con las que trabajo",
-      "case.landing-de-odontoflow-ai":
-        "Landing de OdontoFlow AI: 'Tu recepcionista virtual para clínicas dentales', con botón para solicitar demo por WhatsApp.",
       "cert.certificado-universidad-desarrollo-web":
         "Certificado Universidad Desarrollo Web - FrontEnd Web Developer emitido por Udemy a Diego Mendocilla Reyes",
       "cert.certificado-python-essentials-1":
@@ -280,7 +236,7 @@
         'I build software that <span class="text-gradient">optimizes businesses.</span>',
       "hero.aplicaciones-web-sistemas-de":
         "Web applications, management systems and intelligent automations that help companies and businesses <strong>streamline processes</strong> and <strong>strengthen their digital presence</strong>.",
-      "hero.ver-caso-odontoflow-ai": "View OdontoFlow AI case",
+      "hero.ver-proyectos": "View projects",
       "hero.hablemos-de-tu-proyecto": "Let's talk about your project",
       "hero.proyectos-construidos": "projects built",
       "hero.certificaciones": "certifications",
@@ -320,57 +276,15 @@
       "sol.integraciones-con-apis-y": "API and Database Integrations",
       "sol.conecto-tus-herramientas-pagos":
         "I connect your tools (payments, CRM, spreadsheets, messaging) to PostgreSQL / Supabase databases so information flows on its own.",
-      "case.02-caso-principal": "02 · Flagship case study",
-      "case.odontoflow-ai": 'OdontoFlow <span class="text-gradient">AI</span>',
-      "case.recepcionista-virtual-con-ia":
-        "AI virtual receptionist for dental clinics: answers WhatsApp 24/7, books appointments and handles deposits via Yape and Plin automatically.",
-      "case.ver-demo": "View demo",
-      "case.repositorio": "Repository",
-      "case.landing-de-producto-odontoflow": "Product landing page · OdontoFlow AI",
-      "case.problema": "Problem",
-      "case.pacientes-que-se-pierden": "Patients lost because nobody replied in time",
-      "case.las-clinicas-reciben-consultas":
-        "Clinics get WhatsApp inquiries around the clock, even outside business hours.",
-      "case.la-recepcion-se-satura":
-        "The front desk gets overwhelmed: messages, voice notes, rescheduling and manual payments.",
-      "case.cada-mensaje-sin-respuesta": "Every unanswered message is an appointment lost to a competitor.",
-      "case.solucion": "Solution",
-      "case.una-recepcionista-virtual-que": "A virtual receptionist that never sleeps",
-      "case.atiende-mensajes-y-audios": "Handles WhatsApp messages and voice notes 24/7 in natural language.",
-      "case.consulta-disponibilidad-real-y": "Checks real availability and books appointments in the system.",
-      "case.gestiona-el-pago-de": "Collects booking deposits via Yape and Plin and sends reminders.",
-      "case.panel-para-que-la": "Dashboard where the clinic sees appointments, patients and conversations.",
-      "case.caso-de-uso-clinica": "Use case · Sonrisa Dental Clinic",
-      "case.el-paciente-escribe": "The patient writes in",
-      "case.envia-un-audio-pidiendo": "Sends a voice note asking for a cleaning tomorrow.",
-      "case.la-ia-entiende-y": "The AI understands and replies",
-      "case.transcribe-el-audio-detecta": "Transcribes the audio, detects the intent and offers open slots.",
-      "case.reserva-y-pago": "Booking and payment",
-      "case.el-paciente-elige-10":
-        "The patient picks 10:00 and pays the deposit via Yape. It is saved to the database.",
-      "case.recordatorio-automatico": "Automatic reminder",
-      "case.al-dia-siguiente-recibe":
-        "The next day they get a reminder and the clinic sees the appointment on its dashboard.",
       "case.tecnologias": "Technologies",
-      "case.arquitectura-webhook-de-whatsapp":
-        "Architecture: WhatsApp webhook → orchestration in n8n → LLM for intent and reply → Supabase as the source of truth for appointments and patients → web dashboard.",
-      "case.resultados-esperados": "Expected results",
-      "case.atencion-sin-depender-del": "service that doesn't depend on front-desk hours",
-      "case.1-min": "&lt; 1 min",
-      "case.tiempo-de-respuesta-objetivo": "target response time per message",
-      "case.menos-ausencias": "Fewer no-shows",
-      "case.gracias-a-reservas-pagadas": "thanks to paid bookings and reminders",
-      "case.configuracion-en-24-h": "Set up in 24 h",
-      "case.sin-instalar-nada-en": "nothing to install at the clinic",
-      "case.metas-de-diseno-del": "Product design goals; to be validated with pilot clinics.",
-      "proj.03-proyectos": "03 · Projects",
+      "proj.02-proyectos": "02 · Projects",
       "proj.proyectos-destacados": "Featured projects",
       "proj.productos-reales-construidos-de":
         "Real products built end to end: design, development, data and deployment.",
-      "proj.saas-ia-salud": "SaaS · AI · Healthcare",
-      "proj.recepcionista-virtual-con-ia":
-        "AI virtual receptionist for dental clinics: 24/7 WhatsApp, scheduling and automated payments.",
-      "proj.ver-caso-completo": "View full case study",
+      "proj.landing-saas-salud": "Landing page · SaaS concept",
+      "proj.landing-para-odontoflow":
+        "Landing page for an AI virtual receptionist aimed at dental clinics, with the proposed automation flow: WhatsApp, n8n, AI and Supabase.",
+      "proj.ver-demo": "View demo",
       "proj.pwa-offline-ventas": "PWA · Offline · Sales",
       "proj.pwa-de-ventas-diarias":
         "Daily sales PWA for market stalls: works offline, syncs with Supabase and exports the day's report as an image for WhatsApp.",
@@ -405,13 +319,13 @@
       "proj.proyectos-de-la-carrera":
         "Projects from my Systems and Computer Engineering degree in programming, networking, databases and cybersecurity. See more on my GitHub.",
       "proj.ver-github": "View GitHub",
-      "stack.04-stack": "04 · Stack",
+      "stack.03-stack": "03 · Stack",
       "stack.herramientas-que-uso-para": "The tools I use to take an idea all the way to production.",
       "stack.desarrollo-web": "Web Development",
       "stack.bases-de-datos": "Databases",
       "stack.ia-y-automatizacion": "AI & Automation",
       "stack.herramientas": "Tools",
-      "cert.05-certificaciones": "05 · Certifications",
+      "cert.04-certificaciones": "04 · Certifications",
       "cert.formacion-verificable-que-complementa": "Verifiable training that complements my university degree.",
       "cert.udemy-dic-2026-30": "Udemy · Dec 2026 · 30.5 h",
       "cert.ver-pdf": "View PDF",
@@ -433,7 +347,7 @@
       "cert.futuras-certificaciones": "Upcoming certifications",
       "cert.en-preparacion-2027": "In preparation · 2027",
       "cert.proximamente": "Coming soon",
-      "about.06-sobre-mi": "06 · About me",
+      "about.05-sobre-mi": "05 · About me",
       "about.ingenieria-con-mentalidad-de": "Engineering with a product mindset",
       "about.soy-diego-mendocilla-reyes":
         "I'm <strong>Diego Mendocilla Reyes</strong>, I'm 20 years old and I'm in the <strong>12th semester of Systems and Computer Engineering</strong> at Universidad Tecnológica del Perú.",
@@ -451,7 +365,7 @@
       "about.desarrollo-iterativo-con-entregas": "Iterative development with short releases and real demos.",
       "about.automatizar-y-medir": "Automate and measure",
       "about.conecto-ia-y-apis": "I connect AI and APIs, deploy and measure results.",
-      "contact.07-contacto": "07 · Contact",
+      "contact.06-contacto": "06 · Contact",
       "contact.tienes-un-proceso-que": 'Have a process you want to <span class="text-gradient">automate</span>?',
       "contact.cuentame-tu-idea-o":
         "Tell me about your idea or the problem you want to solve. I reply within 24 hours.",
@@ -459,7 +373,6 @@
       "contact.descargar-cv": "Download CV",
       "footer.diego-mendocilla-reyes-hecho": "Diego Mendocilla Reyes · Handcrafted with HTML, CSS and JS.",
       "footer.pulsa-ctrl-k-para": "Press <kbd>Ctrl</kbd> + <kbd>K</kbd> to navigate",
-      "cmdk.caso-odontoflow-ai": "OdontoFlow AI case study",
       "cmdk.contacto": "Contact",
       "cmdk.copiar-correo": "Copy email",
       "cmdk.abrir-github": "Open GitHub",
@@ -473,8 +386,6 @@
       "hero.datos-rapidos": "Quick facts",
       "hero.ir-a-soluciones": "Go to solutions",
       "misc.tecnologias-con-las-que": "Technologies I work with",
-      "case.landing-de-odontoflow-ai":
-        "OdontoFlow AI landing page: 'Your virtual receptionist for dental clinics', with a button to request a demo on WhatsApp.",
       "cert.certificado-universidad-desarrollo-web":
         "Universidad Desarrollo Web - FrontEnd Web Developer certificate issued by Udemy to Diego Mendocilla Reyes",
       "cert.certificado-python-essentials-1":

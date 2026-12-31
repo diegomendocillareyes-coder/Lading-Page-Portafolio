@@ -92,9 +92,9 @@
       "proj.proyectos-destacados": "Proyectos destacados",
       "proj.productos-reales-construidos-de":
         "Productos reales construidos de punta a punta: diseño, desarrollo, datos y despliegue.",
-      "proj.landing-saas-salud": "Landing page · Propuesta SaaS",
-      "proj.landing-para-odontoflow":
-        "Landing para una recepcionista virtual con IA dirigida a clínicas dentales, con el flujo de automatización propuesto: WhatsApp, n8n, IA y Supabase.",
+      "proj.bot-ia-salud": "Bot con IA · Salud",
+      "proj.bot-de-citas-odontoflow":
+        "Bot con IA para clínicas dentales que agenda, mueve y cancela citas por WhatsApp y chat web, con un panel para gestionarlas.",
       "proj.ver-demo": "Ver demo",
       "proj.pwa-offline-ventas": "PWA · Offline · Ventas",
       "proj.pwa-de-ventas-diarias":
@@ -281,9 +281,9 @@
       "proj.proyectos-destacados": "Featured projects",
       "proj.productos-reales-construidos-de":
         "Real products built end to end: design, development, data and deployment.",
-      "proj.landing-saas-salud": "Landing page · SaaS concept",
-      "proj.landing-para-odontoflow":
-        "Landing page for an AI virtual receptionist aimed at dental clinics, with the proposed automation flow: WhatsApp, n8n, AI and Supabase.",
+      "proj.bot-ia-salud": "AI bot · Healthcare",
+      "proj.bot-de-citas-odontoflow":
+        "AI bot for dental clinics that books, moves and cancels appointments over WhatsApp and web chat, with a dashboard to manage them.",
       "proj.ver-demo": "View demo",
       "proj.pwa-offline-ventas": "PWA · Offline · Sales",
       "proj.pwa-de-ventas-diarias":
